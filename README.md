@@ -1,4 +1,4 @@
-# MediCare HDMS v2.0 (Full-Stack)
+# MediCare HDMS v1.0 (Full-Stack)
 
 Healthcare Data Management System — built with React + Vite frontend, and a Node.js/Express + MySQL backend.
 
